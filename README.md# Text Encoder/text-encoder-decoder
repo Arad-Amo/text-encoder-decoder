@@ -1,0 +1,17 @@
+# Text Encoder/Decoder
+
+A simple Python program to encode and decode text into numbers.
+
+## Encoding Rules
+- Letters a–z → 1–26
+- Space → 27
+- Digits 0–9 → 28–37
+- Symbols → stay the same
+
+## How to Run
+```bash
+python encoder.py
+Enter Message : hello 123
+8-5-12-12-15-27-28-29-30
+Enter Encode Message : 8-5-12-12-15-27-28-29-30
+hello 123
